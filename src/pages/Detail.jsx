@@ -19,7 +19,7 @@ export default function Detail() {
   };
 
   const goModNote = () => {
-    navigate("/modify/" + Number(id));
+    navigate(`/modify/${id}`);
   };
 
   return (
